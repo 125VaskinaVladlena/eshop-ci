@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Laptop",
+    "price": 1200,
+    "description": "Powerful laptop",
+    "created_at": "2026-01-01"
+  },
+  {
+    "name": "Mouse",
+    "price": 25,
+    "description": "Wireless mouse",
+    "created_at": "2026-01-02"
+  }
+]
